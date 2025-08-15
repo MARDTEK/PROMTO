@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Prompts para Gemini</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>MARDTEK - Generador de Prompts para Gemini</h1>
+            <div class="theme-switcher">
+                <label for="theme-switch">Modo Obscuro</label>
+                <input type="checkbox" id="theme-switch">
+            </div>
+        </header>
+
+        <main>
+            <div class="prompt-builder">
+                <div class="step">
+                    <h2>1. El Objetivo</h2>
+                    <textarea id="objetivo" placeholder="¿Qué quiero lograr exactamente con este prompt?"></textarea>
+                </div>
+                <div class="step">
+                    <h2>2. La Persona</h2>
+                    <textarea id="persona" placeholder="Define quién eres o quién quieres que Gemini sea."></textarea>
+                </div>
+                <div class="step">
+                    <h2>3. El Contexto</h2>
+                    <textarea id="contexto" placeholder="Proporciona toda la información de fondo que Gemini necesita."></textarea>
+                </div>
+                <div class="step">
+                    <h2>4. La Tarea</h2>
+                    <textarea id="tarea" placeholder="Describe claramente lo que Gemini debe hacer."></textarea>
+                </div>
+                <div class="step">
+                    <h2>5. Los Constraints (Limitaciones)</h2>
+                    <textarea id="constraints" placeholder="Establece las reglas, límites y requisitos específicos."></textarea>
+                </div>
+                <div class="step">
+                    <h2>6. El Ejemplo (Opcional)</h2>
+                    <textarea id="ejemplo" placeholder="Proporciona un ejemplo de cómo te gustaría que fuera la respuesta."></textarea>
+                </div>
+            </div>
+
+            <div class="prompt-output">
+                <h2>Prompt Generado</h2>
+                <textarea id="generated-prompt" readonly></textarea>
+                <button id="open-button">Abrir</button>
+                <button id="copy-button">Copiar al Portapapeles</button>
+                <button id="save-button">Guardar Como...</button>
+                <button id="reset-button">Reiniciar</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

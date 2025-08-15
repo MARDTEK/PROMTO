@@ -1,0 +1,123 @@
+:root {
+    --primary-color-light: #3a7ca5;
+    --secondary-color-light: #ffffff;
+    --background-color-light: #f0f4f8;
+    --text-color-light: #1d3557;
+    --border-color-light: #d4e0e6;
+
+    --primary-color-dark: #1d3557;
+    --secondary-color-dark: #2a4a6d;
+    --background-color-dark: #0d1b2a;
+    --text-color-dark: #f1faee;
+    --border-color-dark: #457b9d;
+}
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: var(--background-color-light);
+    color: var(--text-color-light);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark-mode {
+    background-color: var(--background-color-dark);
+    color: var(--text-color-dark);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: var(--primary-color-light);
+}
+
+body.dark-mode h1 {
+    color: var(--text-color-dark);
+}
+
+.theme-switcher {
+    display: flex;
+    align-items: center;
+}
+
+.theme-switcher label {
+    margin-right: 10px;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.step h2 {
+    color: var(--primary-color-light);
+    border-bottom: 2px solid var(--primary-color-light);
+    padding-bottom: 5px;
+}
+
+body.dark-mode .step h2 {
+    color: var(--text-color-dark);
+    border-bottom-color: var(--border-color-dark);
+}
+
+textarea {
+    width: 100%;
+    height: 150px;
+    padding: 10px;
+    border: 1px solid var(--border-color-light);
+    border-radius: 5px;
+    background-color: var(--secondary-color-light);
+    color: var(--text-color-light);
+    font-family: monospace;
+    font-size: 14px;
+    resize: vertical;
+}
+
+body.dark-mode textarea {
+    background-color: var(--secondary-color-dark);
+    color: var(--text-color-dark);
+    border-color: var(--border-color-dark);
+}
+
+.prompt-output h2 {
+    color: var(--primary-color-light);
+}
+
+body.dark-mode .prompt-output h2 {
+    color: var(--text-color-dark);
+}
+
+#generated-prompt {
+    height: 400px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--primary-color-light);
+    color: var(--secondary-color-light);
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+body.dark-mode button {
+    background-color: var(--border-color-dark);
+    color: var(--text-color-dark);
+}
